@@ -1,0 +1,179 @@
+/* Beautiful Blackjack Table Styles */
+:root{
+  --bg: #0a0f0d;
+  --felt: #134e18;
+  --felt-2: #0f3e12;
+  --text: #e8f0ea;
+  --muted: #b6c3bb;
+  --accent: #22c55e;
+  --accent-2: #16a34a;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --card: #1a1f1d;
+  --card-edge: #2b312e;
+  --shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+
+body{
+  margin:0;
+  background:
+    radial-gradient(1200px 600px at 50% -10%, rgba(34,197,94,.25), transparent 60%),
+    linear-gradient(180deg, var(--bg), #030705 80%);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.wrapper{
+  width: min(980px, 92vw);
+  margin: 4rem auto;
+  padding: 2rem;
+  background: linear-gradient(180deg, var(--felt), var(--felt-2));
+  border: 2px solid rgba(255,255,255,.06);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+}
+
+.header{
+  text-align:center;
+  margin-bottom: 1.25rem;
+}
+.header h1{
+  margin:0 0 .25rem 0;
+  font-weight: 800;
+  letter-spacing: .5px;
+}
+.tagline{
+  margin:.25rem 0 1rem;
+  color: var(--muted);
+  font-weight:600;
+}
+
+.table{
+  background: rgba(0,0,0,.15);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 18px;
+  padding: 1.5rem;
+}
+
+/* Scoreboard Styles */
+.scoreboard {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: rgba(0,0,0,.2);
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.1);
+}
+
+.win-counter {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  font-size: 1.1rem;
+}
+
+.win-counter span {
+  color: var(--muted);
+}
+
+.win-counter strong {
+  color: var(--accent);
+  font-weight: 800;
+  margin-left: 0.5rem;
+}
+
+.logo pre{
+  margin:0;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-weight:600;
+  white-space: pre;
+  color: #d1fae5;
+  text-shadow: 0 1px 0 rgba(0,0,0,.35);
+  overflow:auto;
+}
+
+.hands{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.hand{
+  background: rgba(0,0,0,.2);
+  border:1px solid rgba(255,255,255,.06);
+  border-radius:14px;
+  padding: 1rem;
+}
+.hand h2{
+  margin:0;
+  font-size: 1.1rem;
+  letter-spacing:.3px;
+}
+
+.cards{
+  display:flex;
+  gap:.5rem;
+  flex-wrap:wrap;
+  margin:.75rem 0;
+}
+.card{
+  min-width: 48px;
+  height: 68px;
+  border-radius: 8px;
+  background: linear-gradient(180deg, var(--card), #101412);
+  border: 1px solid var(--card-edge);
+  box-shadow: var(--shadow);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:800;
+  font-size: 1.1rem;
+}
+
+.score{
+  font-weight:600;
+  color: var(--muted);
+}
+
+.controls{
+  display:flex;
+  gap:.75rem;
+  flex-wrap:wrap;
+  margin-top: 1rem;
+}
+.btn{
+  appearance:none;
+  border:1px solid rgba(255,255,255,.1);
+  background: rgba(255,255,255,.06);
+  color: var(--text);
+  padding:.7rem 1rem;
+  border-radius: 10px;
+  font-weight:700;
+  cursor:pointer;
+  transition: transform .07s ease, background .2s ease;
+}
+.btn:hover{ transform: translateY(-1px); background: rgba(255,255,255,.12);}
+.btn:disabled{ opacity:.5; cursor:not-allowed; }
+.btn.primary{ background: linear-gradient(180deg, var(--accent), var(--accent-2)); border-color: transparent; }
+.btn.primary:hover{ filter: brightness(1.05); }
+
+.status{
+  margin-top: 1rem;
+  font-weight:800;
+  letter-spacing:.3px;
+}
+.status.win{ color:#a7f3d0; }
+.status.lose{ color: var(--danger); }
+.status.draw{ color: var(--warning); }
+
+.footer{
+  text-align:center;
+  margin-top: 1rem;
+  color:var(--muted);
+}

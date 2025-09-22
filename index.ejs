@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Blackjack — Play in Browser</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <main class="wrapper">
+      <header class="header">
+        <h1>Blackjack</h1>
+        <p class="tagline">♠️ ♥️ Try to hit 21 without busting! ♦️ ♣️</p>
+      </header>
+
+      <section class="table">
+        <div class="logo">
+<pre id="banner"></pre>
+        </div>
+
+        <div class="scoreboard">
+          <div class="win-counter">
+            <span>Computer Wins: <strong id="comp-wins">0</strong></span>
+            <span>Your Wins: <strong id="your-wins">0</strong></span>
+          </div>
+        </div>
+
+        <div class="hands">
+          <div class="hand">
+            <h2>Computer</h2>
+            <div id="comp-cards" class="cards"></div>
+            <div class="score">Score: <span id="comp-score">?</span></div>
+          </div>
+          <div class="hand">
+            <h2>You</h2>
+            <div id="your-cards" class="cards"></div>
+            <div class="score">Score: <span id="your-score">0</span></div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="new-game" class="btn primary">New Game</button>
+          <button id="hit" class="btn" disabled>Hit</button>
+          <button id="stand" class="btn" disabled>Stand</button>
+        </div>
+
+        <div id="status" class="status"></div>
+      </section>
+
+    </main>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
